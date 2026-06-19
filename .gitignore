@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data & generated outputs
+data/*.csv
+data/*.png
+
+# Models (downloaded automatically on first run)
+*.pt
+yolo11n.pt
+
+# IDE
+.vscode/
+.idea/
+
+# 舊的開發筆記 / 程式碼 dump（不納入版本控制）
+Personal Assistant.txt
