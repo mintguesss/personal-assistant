@@ -34,7 +34,7 @@
 ## 🚀 快速開始
 
 ```bash
-git clone https://github.com/<your-account>/personal-assistant.git
+git clone https://github.com/mintguesss/personal-assistant.git
 cd personal-assistant
 pip install -r requirements.txt
 python main.py
